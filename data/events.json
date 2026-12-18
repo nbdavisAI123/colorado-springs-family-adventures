@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-18",
+  "city": "Colorado Springs, CO",
+  "timezone": "America/Denver",
+  "events": [
+    {
+      "id": "skate",
+      "title": "Skate with the Stampede",
+      "venue": "Acacia Park",
+      "address": "115 E Platte Ave, Colorado Springs, CO 80903",
+      "dates": [
+        "2026-12-18"
+      ],
+      "time": "4–6 PM or 7–9 PM",
+      "price": "$15 / skater",
+      "min_price": 15,
+      "tags": [
+        "Outdoors",
+        "Date night",
+        "Grandparents"
+      ],
+      "description": "Outdoor ice skating with a football-team theme. Skates included; children age four and under are free with a paid adult. Young children can watch from the sidelines. Tickets sold on site; check weather.",
+      "source_url": "https://www.downtowncs.com/event/skate/",
+      "photo_url": "https://www.uncovercolorado.com/ice-skating/acacia-park-ice-rink/",
+      "latitude": 38.837872072513,
+      "longitude": -104.822438510518,
+      "image": null,
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "show",
+      "title": "Classic Holiday Dinner Show",
+      "venue": "The Broadmoor",
+      "address": "1 Lake Ave, Colorado Springs, CO 80906",
+      "dates": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-24"
+      ],
+      "time": "Dinner 7 PM · show 8 PM",
+      "price": "$90–$160 / ticket (guide)",
+      "min_price": 90,
+      "tags": [
+        "Indoors",
+        "Date night",
+        "Grandparents"
+      ],
+      "description": "Special holiday dining and entertainment with live music. Prior guide advertised these dates and prices; confirm details directly before planning. More suitable for adults or older children.",
+      "source_url": "https://www.broadmoor.com/special-events",
+      "photo_url": "https://www.uncovercolorado.com/colorado-springs-christmas-events/",
+      "latitude": 38.790983873788,
+      "longitude": -104.850418644422,
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/USA_Colorado_Broadmoor_Back%282%29.JPG/960px-USA_Colorado_Broadmoor_Back%282%29.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:USA_Colorado_Broadmoor_Back(2).JPG",
+        "credit": "Keith Knapp · Broadmoor venue (2011) · resized",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "alt": "Broadmoor Hotel exterior, historical venue photograph"
+      },
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "park",
+      "title": "John Venezia Park",
+      "venue": "John Venezia Community Park",
+      "address": "3555 Briargate Pkwy, Colorado Springs, CO 80920",
+      "dates": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24",
+        "2026-12-25"
+      ],
+      "time": "5 AM–10 PM · daylight recommended",
+      "price": "Free",
+      "min_price": 0,
+      "tags": [
+        "Outdoors",
+        "Infant/toddler",
+        "Dog friendly",
+        "Grandparents"
+      ],
+      "description": "Stroller-friendly sidewalks, mountain views and playgrounds. Leashed dogs are welcome. Bring layers; seasonal restrooms may be closed.",
+      "source_url": "https://coloradosprings.gov/parks/page/john-venezia-community-park",
+      "photo_url": "https://www.pinterest.com/pin/john-venezia-park--320951910951581115/",
+      "latitude": 38.96508,
+      "longitude": -104.761279,
+      "image": null,
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "reindeer",
+      "title": "Meet live reindeer",
+      "venue": "SCHEELS",
+      "address": "1226 Interquest Pkwy, Colorado Springs, CO 80921",
+      "dates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "From 3 PM · verify end time",
+      "price": "Price not published",
+      "min_price": null,
+      "tags": [
+        "Infant/toddler",
+        "Grandparents",
+        "Family"
+      ],
+      "description": "Meet live reindeer, learn about the animals and take a festive photograph. Confirm the session end time and any admission charge with the store.",
+      "source_url": "https://happeningnext.com/event/meet-the-reindeer-at-scheels-eid3a0ee4pkh0",
+      "photo_url": "https://www.spanglersubaru.com/reindeer-photoshoot",
+      "latitude": 38.993796593972,
+      "longitude": -104.806172756854,
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Reindeer_Lapland_Finland_2009.jpg/960px-Reindeer_Lapland_Finland_2009.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Reindeer_Lapland_Finland_2009.jpg",
+        "credit": "Paasikivi · illustrative reindeer in Finland (2009) · resized",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Illustrative photograph of a reindeer in Lapland, not the local event"
+      },
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "santa",
+      "title": "Meet Santa & Mrs. Claus",
+      "venue": "SCHEELS",
+      "address": "1226 Interquest Pkwy, Colorado Springs, CO 80921",
+      "dates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "Sat 10:30 AM–1:30 PM · Sun 1–4 PM",
+      "price": "Free",
+      "min_price": 0,
+      "tags": [
+        "Indoors",
+        "Infant/toddler",
+        "Grandparents",
+        "Family"
+      ],
+      "description": "Meet Santa and Mrs. Claus and take your own photographs. Register one spot per family; check availability. A separate sensory-friendly session is listed Saturday from 9–10 AM.",
+      "source_url": "https://www.scheels.com/p/EVENTS-CS-SANTAMRS-CMAS26",
+      "photo_url": "https://www.spanglersubaru.com/reindeer-photoshoot",
+      "latitude": 38.993796593972,
+      "longitude": -104.806172756854,
+      "image": null,
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "gym",
+      "title": "Sensory-friendly Santa & open play",
+      "venue": "We Rock the Spectrum",
+      "address": "4412 Austin Bluffs Pkwy, Colorado Springs, CO 80918",
+      "dates": [
+        "2026-12-19"
+      ],
+      "time": "3–6 PM",
+      "price": "$20 / child · adults free",
+      "min_price": 20,
+      "tags": [
+        "Indoors",
+        "Infant/toddler",
+        "Grandparents",
+        "Family"
+      ],
+      "description": "Indoor sensory play and a relaxed Santa visit. The organizer listing and venue website give different addresses, so confirm the location directly before leaving.",
+      "source_url": "https://happeningnext.com/event/a-sensory-friendly-visit-with-santa-at-we-rock-the-spectrum-eid3a0ecjkrbn",
+      "photo_url": "https://werockthespectrumcoloradosprings.com/rock/",
+      "latitude": 38.897346453228,
+      "longitude": -104.750248698867,
+      "image": null,
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "market",
+      "title": "German Christmas Market",
+      "venue": "Bancroft Park · Old Colorado City",
+      "address": "2408 W Colorado Ave, Colorado Springs, CO 80904",
+      "dates": [
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "time": "Noon–8 PM · confirm Santa hours",
+      "price": "Free admission",
+      "min_price": 0,
+      "tags": [
+        "Outdoors",
+        "Infant/toddler",
+        "Grandparents",
+        "Family",
+        "Date night"
+      ],
+      "description": "Browse local gifts, German food, music and wooden stalls. A heated entertainment tent offers a warmer break. Free shuttle service is listed for Dec 19–20. Purchases cost extra.",
+      "source_url": "https://www.occchristkindlmarket.com/",
+      "photo_url": "https://www.occchristkindlmarket.com/event-details/opening-ceremony-tree-lighting",
+      "latitude": 38.846939028635,
+      "longitude": -104.861135410546,
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bancroft_Park%2C_history_3%2C_Old_Colorado_City.jpg/960px-Bancroft_Park%2C_history_3%2C_Old_Colorado_City.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bancroft_Park,_history_3,_Old_Colorado_City.jpg",
+        "credit": "Xnatedawgx · Bancroft Park (2016) · resized",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Bancroft Park historical venue photograph, not the current market"
+      },
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "money",
+      "title": "Holiday at the Money Museum",
+      "venue": "Edward C. Rochette Money Museum",
+      "address": "818 N Cascade Ave, Colorado Springs, CO 80903",
+      "dates": [
+        "2026-12-22"
+      ],
+      "time": "1:30–4 PM",
+      "price": "Free",
+      "min_price": 0,
+      "tags": [
+        "Indoors",
+        "Infant/toddler",
+        "Grandparents",
+        "Family"
+      ],
+      "description": "Try holiday activities, visit Santa, see a miniature coin-minting demonstration and explore the museum.",
+      "source_url": "https://www.visitcos.com/events/holiday-at-the-money-museum/",
+      "photo_url": "https://www.colorado.com/colorado-springs/american-numismatic-association-money-museum",
+      "latitude": 38.845869120604,
+      "longitude": -104.825285423931,
+      "image": null,
+      "verified_on": "2026-12-18"
+    },
+    {
+      "id": "disney",
+      "title": "Disney On Ice: Magic of Family",
+      "venue": "The Broadmoor World Arena",
+      "address": "3185 Venetucci Blvd, Colorado Springs, CO 80906",
+      "dates": [
+        "2027-03-25",
+        "2027-03-26",
+        "2027-03-27",
+        "2027-03-28"
+      ],
+      "time": "Thu/Fri 7 PM · Sat 11 AM, 3 PM, 6:30 PM · Sun 3 PM",
+      "price": "Varies by seat",
+      "min_price": null,
+      "tags": [
+        "Indoors",
+        "Infant/toddler",
+        "Grandparents",
+        "Family"
+      ],
+      "description": "Live skating entertainment featuring Disney stories and characters. Guests aged two and older require tickets. Confirm seat prices and showtimes.",
+      "source_url": "https://www.broadmoorworldarena.com/events/detail/disneyonice-27",
+      "photo_url": "https://www.disneyonice.com/en-us/holiday-magic/",
+      "latitude": 38.788265077764,
+      "longitude": -104.79424488954,
+      "image": null,
+      "verified_on": "2026-12-18"
+    }
+  ],
+  "getaways": [
+    {
+      "id": "anaheim",
+      "title": "Disneyland getaway",
+      "venue": "Anaheim Majestic Garden Hotel",
+      "dates_label": "Jan 1–Mar 31, 2027",
+      "price": "From $119 / night",
+      "description": "Castle-style hotel with spacious rooms and a free shuttle to Disneyland. Room rate subject to availability; parking is $12/day for one vehicle.",
+      "source_url": "https://majesticgardenhotel.com/specials/majestic-savings/",
+      "photo_url": "https://rare-gallery.com/852581-majestic-garden-hotel-usa-disneyland-parks-houses-california-.html",
+      "image": null
+    },
+    {
+      "id": "chicago",
+      "title": "A Chicago escape",
+      "venue": "Four Seasons Hotel Chicago",
+      "dates_label": "Selected dates through Dec 31, 2027",
+      "price": "20% off room + dining",
+      "description": "Two-night minimum. Consider a visit to Lincoln Park Zoo, where standard admission is free. Check blackout dates and the final rate.",
+      "source_url": "https://www.fourseasons.com/chicago/offers/windy-city-getaway/",
+      "photo_url": "https://www.fourseasons.com/chicago/accommodations/",
+      "image": null
+    },
+    {
+      "id": "stay",
+      "title": "Christmas Eve staycation",
+      "venue": "The Broadmoor",
+      "dates_label": "Thu, Dec 24",
+      "price": "From $705 (guide)",
+      "description": "A local luxury overnight and holiday dinner show for two, as advertised in the original guide. Confirm offer availability and rate directly with the resort.",
+      "source_url": "https://www.broadmoor.com/special-offers/classic-holiday",
+      "photo_url": "https://www.uncovercolorado.com/colorado-springs-christmas-events/",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/USA_Colorado_Broadmoor_Back%282%29.JPG/960px-USA_Colorado_Broadmoor_Back%282%29.JPG",
+        "source_url": "https://commons.wikimedia.org/wiki/File:USA_Colorado_Broadmoor_Back(2).JPG",
+        "credit": "Keith Knapp · Broadmoor venue (2011) · resized",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "alt": "Broadmoor Hotel exterior, historical venue photograph"
+      }
+    }
+  ],
+  "weather": {
+    "date": "2026-12-18",
+    "summary": "Mostly sunny",
+    "high_f": 40,
+    "low_f": 30,
+    "precip_percent": null,
+    "wind": null,
+    "source_name": "Weather Underground — Colorado Springs (80923)",
+    "source_url": "https://www.wunderground.com/forecast/us/co/colorado-springs/80923",
+    "checked_at": "2026-12-18T16:51:38+00:00",
+    "issued_at": null,
+    "status": "available",
+    "zip_code": "80923"
+  }
+}
