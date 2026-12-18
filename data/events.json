@@ -20,7 +20,7 @@
         "Date night",
         "Grandparents"
       ],
-      "description": "Outdoor ice skating with a football-team theme. Skates included; children age four and under are free with a paid adult. Young children can watch from the sidelines. Tickets sold on site; check weather.",
+      "description": "Two outdoor ice-skating sessions with the Colorado Stampede and a prize wheel. Admission includes skates; ages four and under free with a paid adult. A team-color discount is advertised; tickets on site only.",
       "source_url": "https://www.downtowncs.com/event/skate/",
       "photo_url": "https://www.uncovercolorado.com/ice-skating/acacia-park-ice-rink/",
       "latitude": 38.837872072513,
@@ -39,15 +39,15 @@
         "2026-12-24"
       ],
       "time": "Dinner 7 PM · show 8 PM",
-      "price": "$90–$160 / ticket (guide)",
-      "min_price": 90,
+      "price": "$90–$160 reported; verify ticket price",
+      "min_price": null,
       "tags": [
         "Indoors",
         "Date night",
         "Grandparents"
       ],
-      "description": "Special holiday dining and entertainment with live music. Prior guide advertised these dates and prices; confirm details directly before planning. More suitable for adults or older children.",
-      "source_url": "https://www.broadmoor.com/special-events",
+      "description": "A holiday dinner followed by live music and seasonal entertainment. The venue confirms December 18, 19 and 24; doors 6 PM, dinner 7 PM, show 8 PM. Check ticket availability.",
+      "source_url": "https://www.broadmoor.com/special-events/the-broadmoors-holiday-show",
       "photo_url": "https://www.uncovercolorado.com/colorado-springs-christmas-events/",
       "latitude": 38.790983873788,
       "longitude": -104.850418644422,
@@ -73,8 +73,7 @@
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24",
-        "2026-12-25"
+        "2026-12-24"
       ],
       "time": "5 AM–10 PM · daylight recommended",
       "price": "Free",
@@ -82,47 +81,45 @@
       "tags": [
         "Outdoors",
         "Infant/toddler",
-        "Dog friendly",
         "Grandparents"
       ],
-      "description": "Stroller-friendly sidewalks, mountain views and playgrounds. Leashed dogs are welcome. Bring layers; seasonal restrooms may be closed.",
-      "source_url": "https://coloradosprings.gov/parks/page/john-venezia-community-park",
-      "photo_url": "https://www.pinterest.com/pin/john-venezia-park--320951910951581115/",
+      "description": "Paved walking routes, open spaces, playgrounds and mountain views. Seasonal facilities may be closed; check weather before an outdoor visit.",
+      "source_url": "https://www.cmc.org/books/education-adventure/trips/routes-places/john-venezia-community-park",
+      "photo_url": "https://www.cmc.org/books/education-adventure/trips/routes-places/john-venezia-community-park",
       "latitude": 38.96508,
       "longitude": -104.761279,
       "image": null,
       "verified_on": "2026-12-18"
     },
     {
-      "id": "reindeer",
-      "title": "Meet live reindeer",
-      "venue": "SCHEELS",
-      "address": "1226 Interquest Pkwy, Colorado Springs, CO 80921",
+      "id": "garden-of-the-gods",
+      "title": "Garden of the Gods winter outing",
+      "venue": "Garden of the Gods Visitor & Nature Center",
+      "address": "1805 N 30th St, Colorado Springs, CO 80904",
       "dates": [
+        "2026-12-18",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
       ],
-      "time": "From 3 PM · verify end time",
-      "price": "Price not published",
-      "min_price": null,
+      "time": "Park 5 AM–9 PM; visitor center 9 AM–5 PM",
+      "price": "Free",
+      "min_price": 0,
       "tags": [
-        "Infant/toddler",
+        "Outdoors",
+        "Dog friendly",
         "Grandparents",
         "Family"
       ],
-      "description": "Meet live reindeer, learn about the animals and take a festive photograph. Confirm the session end time and any admission charge with the store.",
-      "source_url": "https://happeningnext.com/event/meet-the-reindeer-at-scheels-eid3a0ee4pkh0",
-      "photo_url": "https://www.spanglersubaru.com/reindeer-photoshoot",
-      "latitude": 38.993796593972,
-      "longitude": -104.806172756854,
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Reindeer_Lapland_Finland_2009.jpg/960px-Reindeer_Lapland_Finland_2009.jpg",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Reindeer_Lapland_Finland_2009.jpg",
-        "credit": "Paasikivi · illustrative reindeer in Finland (2009) · resized",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "alt": "Illustrative photograph of a reindeer in Lapland, not the local event"
-      },
+      "description": "A scenic drive or short daylight walk among red rock formations. Leashed dogs are permitted in the park; check trail conditions and weather before setting out.",
+      "source_url": "https://gardenofgods.com/park-info/",
+      "photo_url": "https://gardenofgods.com/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
       "verified_on": "2026-12-18"
     },
     {
@@ -135,7 +132,7 @@
         "2026-12-20"
       ],
       "time": "Sat 10:30 AM–1:30 PM · Sun 1–4 PM",
-      "price": "Free",
+      "price": "Free; registration required",
       "min_price": 0,
       "tags": [
         "Indoors",
@@ -143,7 +140,7 @@
         "Grandparents",
         "Family"
       ],
-      "description": "Meet Santa and Mrs. Claus and take your own photographs. Register one spot per family; check availability. A separate sensory-friendly session is listed Saturday from 9–10 AM.",
+      "description": "Meet Santa and Mrs. Claus at Wildlife Mountain. Saturday 10:30 AM–1:30 PM or Sunday 1–4 PM, with timed registration and limited places; confirm available slots.",
       "source_url": "https://www.scheels.com/p/EVENTS-CS-SANTAMRS-CMAS26",
       "photo_url": "https://www.spanglersubaru.com/reindeer-photoshoot",
       "latitude": 38.993796593972,
@@ -168,11 +165,11 @@
         "Grandparents",
         "Family"
       ],
-      "description": "Indoor sensory play and a relaxed Santa visit. The organizer listing and venue website give different addresses, so confirm the location directly before leaving.",
-      "source_url": "https://happeningnext.com/event/a-sensory-friendly-visit-with-santa-at-we-rock-the-spectrum-eid3a0ecjkrbn",
-      "photo_url": "https://werockthespectrumcoloradosprings.com/rock/",
-      "latitude": 38.897346453228,
-      "longitude": -104.750248698867,
+      "description": "Indoor play and a relaxed private visit with Santa. Event listing advertises $20 per child and free adult entry; verify availability before attending. The official gym address is on Austin Bluffs Parkway.",
+      "source_url": "https://frontrangepeds.com/event/sensory-santa-visits-colorado-springs/",
+      "photo_url": "https://werockthespectrumcoloradosprings.com/",
+      "latitude": 38.897404,
+      "longitude": -104.75018,
       "image": null,
       "verified_on": "2026-12-18"
     },
@@ -189,7 +186,7 @@
         "2026-12-22",
         "2026-12-23"
       ],
-      "time": "Noon–8 PM · confirm Santa hours",
+      "time": "Noon–8 PM",
       "price": "Free admission",
       "min_price": 0,
       "tags": [
@@ -199,7 +196,7 @@
         "Family",
         "Date night"
       ],
-      "description": "Browse local gifts, German food, music and wooden stalls. A heated entertainment tent offers a warmer break. Free shuttle service is listed for Dec 19–20. Purchases cost extra.",
+      "description": "Traditional German-style holiday market with vendor huts and a heated entertainment tent. Admission is free; food and shopping cost extra. Free shuttle from downtown December 19–20; parking fees may apply.",
       "source_url": "https://www.occchristkindlmarket.com/",
       "photo_url": "https://www.occchristkindlmarket.com/event-details/opening-ceremony-tree-lighting",
       "latitude": 38.846939028635,
@@ -231,7 +228,7 @@
         "Grandparents",
         "Family"
       ],
-      "description": "Try holiday activities, visit Santa, see a miniature coin-minting demonstration and explore the museum.",
+      "description": "Free museum holiday celebration, with miniature coin-press demonstrations, games, ornament-making and a visit with Santa.",
       "source_url": "https://www.visitcos.com/events/holiday-at-the-money-museum/",
       "photo_url": "https://www.colorado.com/colorado-springs/american-numismatic-association-money-museum",
       "latitude": 38.845869120604,
@@ -251,7 +248,7 @@
         "2027-03-28"
       ],
       "time": "Thu/Fri 7 PM · Sat 11 AM, 3 PM, 6:30 PM · Sun 3 PM",
-      "price": "Varies by seat",
+      "price": "Ticket price varies; check official booking",
       "min_price": null,
       "tags": [
         "Indoors",
@@ -259,7 +256,7 @@
         "Grandparents",
         "Family"
       ],
-      "description": "Live skating entertainment featuring Disney stories and characters. Guests aged two and older require tickets. Confirm seat prices and showtimes.",
+      "description": "Six scheduled performances with stories and music from Frozen and Encanto. Check the official ticket seller for pricing and seats.",
       "source_url": "https://www.broadmoorworldarena.com/events/detail/disneyonice-27",
       "photo_url": "https://www.disneyonice.com/en-us/holiday-magic/",
       "latitude": 38.788265077764,
@@ -274,8 +271,8 @@
       "title": "Disneyland getaway",
       "venue": "Anaheim Majestic Garden Hotel",
       "dates_label": "Jan 1–Mar 31, 2027",
-      "price": "From $119 / night",
-      "description": "Castle-style hotel with spacious rooms and a free shuttle to Disneyland. Room rate subject to availability; parking is $12/day for one vehicle.",
+      "price": "From $119/night + $12 daily parking",
+      "description": "Advertised hotel promotion for stays Jan 1–Mar 31, 2027, with complimentary Disneyland shuttle. Taxes, tickets and availability are separate.",
       "source_url": "https://majesticgardenhotel.com/specials/majestic-savings/",
       "photo_url": "https://rare-gallery.com/852581-majestic-garden-hotel-usa-disneyland-parks-houses-california-.html",
       "image": null
@@ -286,7 +283,7 @@
       "venue": "Four Seasons Hotel Chicago",
       "dates_label": "Selected dates through Dec 31, 2027",
       "price": "20% off room + dining",
-      "description": "Two-night minimum. Consider a visit to Lincoln Park Zoo, where standard admission is free. Check blackout dates and the final rate.",
+      "description": "20% off room rates and dining at Adorn for qualifying stays of at least two nights on selected dates through Dec 31, 2027; subject to availability and restrictions.",
       "source_url": "https://www.fourseasons.com/chicago/offers/windy-city-getaway/",
       "photo_url": "https://www.fourseasons.com/chicago/accommodations/",
       "image": null
@@ -296,8 +293,8 @@
       "title": "Christmas Eve staycation",
       "venue": "The Broadmoor",
       "dates_label": "Thu, Dec 24",
-      "price": "From $705 (guide)",
-      "description": "A local luxury overnight and holiday dinner show for two, as advertised in the original guide. Confirm offer availability and rate directly with the resort.",
+      "price": "From $705, double occupancy; taxes excluded",
+      "description": "One-night Christmas Eve package with tickets to the holiday dinner show. Resort charge included, taxes extra; limited availability.",
       "source_url": "https://www.broadmoor.com/special-offers/classic-holiday",
       "photo_url": "https://www.uncovercolorado.com/colorado-springs-christmas-events/",
       "image": {
@@ -319,7 +316,7 @@
     "wind": null,
     "source_name": "Weather Underground — Colorado Springs (80923)",
     "source_url": "https://www.wunderground.com/forecast/us/co/colorado-springs/80923",
-    "checked_at": "2026-12-18T16:51:38+00:00",
+    "checked_at": "2026-12-18T17:02:43+00:00",
     "issued_at": null,
     "status": "available",
     "zip_code": "80923"
