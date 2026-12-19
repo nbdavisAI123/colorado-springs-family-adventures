@@ -1,0 +1,217 @@
+{
+  "events": [
+    {
+      "id": "park",
+      "title": "John Venezia Park",
+      "venue": "John Venezia Community Park",
+      "address": "3555 Briargate Pkwy, Colorado Springs, CO 80920",
+      "dates": [
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "time": "5 AM–10 PM · daylight recommended",
+      "price": "Free",
+      "min_price": 0,
+      "tags": [
+        "Outdoors",
+        "Infant/toddler",
+        "Grandparents"
+      ],
+      "description": "Paved walking routes, open spaces, playgrounds and mountain views. Seasonal facilities may be closed; check weather before an outdoor visit.",
+      "source_url": "https://www.cmc.org/books/education-adventure/trips/routes-places/john-venezia-community-park",
+      "photo_url": "https://www.cmc.org/books/education-adventure/trips/routes-places/john-venezia-community-park",
+      "latitude": 38.96508,
+      "longitude": -104.761279,
+      "image": null,
+      "verified_on": "2026-12-19"
+    },
+    {
+      "id": "garden-of-the-gods",
+      "title": "Garden of the Gods winter outing",
+      "venue": "Garden of the Gods Visitor & Nature Center",
+      "address": "1805 N 30th St, Colorado Springs, CO 80904",
+      "dates": [
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23",
+        "2026-12-24"
+      ],
+      "time": "Park 5 AM–9 PM; visitor center 9 AM–5 PM",
+      "price": "Free",
+      "min_price": 0,
+      "tags": [
+        "Outdoors",
+        "Dog friendly",
+        "Grandparents",
+        "Family"
+      ],
+      "description": "A scenic drive or short daylight walk among red rock formations. Leashed dogs are permitted in the park; check trail conditions and weather before setting out.",
+      "source_url": "https://gardenofgods.com/park-info/",
+      "photo_url": "https://gardenofgods.com/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-19"
+    },
+    {
+      "id": "santa",
+      "title": "Meet Santa & Mrs. Claus",
+      "venue": "SCHEELS",
+      "address": "1226 Interquest Pkwy, Colorado Springs, CO 80921",
+      "dates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "time": "Sat 10:30 AM–1:30 PM · Sun 1–4 PM",
+      "price": "Free; registration required",
+      "min_price": 0,
+      "tags": [
+        "Indoors",
+        "Infant/toddler",
+        "Grandparents",
+        "Family"
+      ],
+      "description": "Meet Santa and Mrs. Claus at Wildlife Mountain. Saturday 10:30 AM–1:30 PM or Sunday 1–4 PM, with timed registration and limited places; confirm available slots.",
+      "source_url": "https://www.scheels.com/p/EVENTS-CS-SANTAMRS-CMAS26",
+      "photo_url": "https://www.spanglersubaru.com/reindeer-photoshoot",
+      "latitude": 38.993796593972,
+      "longitude": -104.806172756854,
+      "image": null,
+      "verified_on": "2026-12-19"
+    },
+    {
+      "id": "gym",
+      "title": "Sensory-friendly Santa & open play",
+      "venue": "We Rock the Spectrum",
+      "address": "4412 Austin Bluffs Pkwy, Colorado Springs, CO 80918",
+      "dates": [
+        "2026-12-19"
+      ],
+      "time": "3–6 PM",
+      "price": "Check with venue",
+      "min_price": null,
+      "tags": [
+        "Indoors",
+        "Infant/toddler",
+        "Grandparents",
+        "Family"
+      ],
+      "description": "An indoor sensory-friendly Santa visit at We Rock the Spectrum. Check registration and pricing before going.",
+      "source_url": "https://frontrangepeds.com/event/sensory-santa-visits-colorado-springs/",
+      "photo_url": "https://werockthespectrumcoloradosprings.com/",
+      "latitude": 38.897404,
+      "longitude": -104.75018,
+      "image": null,
+      "verified_on": "2026-12-19"
+    },
+    {
+      "id": "market",
+      "title": "German Christmas Market",
+      "venue": "Bancroft Park · Old Colorado City",
+      "address": "2408 W Colorado Ave, Colorado Springs, CO 80904",
+      "dates": [
+        "2026-12-19",
+        "2026-12-20",
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
+      ],
+      "time": "Noon–8 PM",
+      "price": "Free admission",
+      "min_price": 0,
+      "tags": [
+        "Outdoors",
+        "Infant/toddler",
+        "Grandparents",
+        "Family",
+        "Date night"
+      ],
+      "description": "Traditional German-style holiday market with vendor huts and a heated entertainment tent. Admission is free; food and shopping cost extra.",
+      "source_url": "https://www.occchristkindlmarket.com/",
+      "photo_url": "https://www.occchristkindlmarket.com/event-details/opening-ceremony-tree-lighting",
+      "latitude": 38.846939028635,
+      "longitude": -104.861135410546,
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bancroft_Park%2C_history_3%2C_Old_Colorado_City.jpg/960px-Bancroft_Park%2C_history_3%2C_Old_Colorado_City.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bancroft_Park,_history_3,_Old_Colorado_City.jpg",
+        "credit": "Xnatedawgx · Bancroft Park (2016) · resized",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "alt": "Bancroft Park historical venue photograph, not the current market"
+      },
+      "verified_on": "2026-12-19"
+    },
+    {
+      "id": "money",
+      "title": "Holiday at the Money Museum",
+      "venue": "Edward C. Rochette Money Museum",
+      "address": "818 N Cascade Ave, Colorado Springs, CO 80903",
+      "dates": [
+        "2026-12-22"
+      ],
+      "time": "1:30–4 PM",
+      "price": "Free",
+      "min_price": 0,
+      "tags": [
+        "Indoors",
+        "Infant/toddler",
+        "Grandparents",
+        "Family"
+      ],
+      "description": "Free museum holiday celebration, with miniature coin-press demonstrations, games, ornament-making and a visit with Santa.",
+      "source_url": "https://www.visitcos.com/events/holiday-at-the-money-museum/",
+      "photo_url": "https://www.colorado.com/colorado-springs/american-numismatic-association-money-museum",
+      "latitude": 38.845869120604,
+      "longitude": -104.825285423931,
+      "image": null,
+      "verified_on": "2026-12-19"
+    },
+    {
+      "id": "disney",
+      "title": "Disney On Ice: Magic of Family",
+      "venue": "The Broadmoor World Arena",
+      "address": "3185 Venetucci Blvd, Colorado Springs, CO 80906",
+      "dates": [
+        "2027-03-25",
+        "2027-03-26",
+        "2027-03-27",
+        "2027-03-28"
+      ],
+      "time": "Thu/Fri 7 PM · Sat 11 AM, 3 PM, 6:30 PM · Sun 3 PM",
+      "price": "Ticket price varies; check official booking",
+      "min_price": null,
+      "tags": [
+        "Indoors",
+        "Infant/toddler",
+        "Grandparents",
+        "Family"
+      ],
+      "description": "Six scheduled performances with stories and music from Frozen and Encanto. Check the official ticket seller for pricing and seats.",
+      "source_url": "https://www.broadmoorworldarena.com/events/detail/disneyonice-27",
+      "photo_url": "https://www.disneyonice.com/en-us/holiday-magic/",
+      "latitude": 38.788265077764,
+      "longitude": -104.79424488954,
+      "image": null,
+      "verified_on": "2026-12-19"
+    }
+  ],
+  "getaways": [
+    {
+      "id": "chicago",
+      "title": "A Chicago escape",
+      "venue": "Four Seasons Hotel Chicago",
+      "dates_label": "Selected dates through Dec 31, 2027",
+      "price": "20% off room + dining",
+      "description": "20% off room rates and dining at Adorn for qualifying stays of at least two nights on selected dates through Dec 31, 2027; subject to availability and restrictions.",
+      "source_url": "https://www.fourseasons.com/chicago/offers/windy-city-getaway/",
+      "photo_url": "https://www.fourseasons.com/chicago/accommodations/",
+      "image": null
+    }
+  ]
+}
