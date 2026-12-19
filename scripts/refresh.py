@@ -146,12 +146,16 @@ def refresh(data):
             e.update(time="1–4 PM", description="Visit Santa and Mrs. Claus at Wildlife Mountain. Check for available registration slots.")
         events.append(dict(e, dates=dates, verified_on=TODAY))
     links = list(dict.fromkeys(Page(get(BASE)).links))
+    print("VisitCOS event links", len(links))
     for url in links[:22]:
         if len(events) >= 30 or any(e["source_url"].rstrip("/") == url.rstrip("/") for e in events):
             continue
         time.sleep(0.6)
         try:
-            item = visitor_event(url, Page(get(url)))
+            detail = Page(get(url))
+            if os.getenv("GITHUB_EVENT_NAME") == "push":
+                print("Calendar", url, repr(detail.name[:90]), repr(detail.text.partition(detail.name)[2][:125] if detail.name else "missing heading"))
+            item = visitor_event(url, detail)
         except ValueError:
             continue
         if item and not any(set(e["dates"]) & set(item["dates"]) and
