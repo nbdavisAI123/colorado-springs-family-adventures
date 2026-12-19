@@ -1,73 +1,15 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "city": "Colorado Springs, CO",
   "timezone": "America/Denver",
   "events": [
-    {
-      "id": "skate",
-      "title": "Skate with the Stampede",
-      "venue": "Acacia Park",
-      "address": "115 E Platte Ave, Colorado Springs, CO 80903",
-      "dates": [
-        "2026-12-18"
-      ],
-      "time": "4–6 PM or 7–9 PM",
-      "price": "$15 / skater",
-      "min_price": 15,
-      "tags": [
-        "Outdoors",
-        "Date night",
-        "Grandparents"
-      ],
-      "description": "Two outdoor ice-skating sessions with the Colorado Stampede and a prize wheel. Admission includes skates; ages four and under free with a paid adult. A team-color discount is advertised; tickets on site only.",
-      "source_url": "https://www.downtowncs.com/event/skate/",
-      "photo_url": "https://www.uncovercolorado.com/ice-skating/acacia-park-ice-rink/",
-      "latitude": 38.837872072513,
-      "longitude": -104.822438510518,
-      "image": null,
-      "verified_on": "2026-12-18"
-    },
-    {
-      "id": "show",
-      "title": "Classic Holiday Dinner Show",
-      "venue": "The Broadmoor",
-      "address": "1 Lake Ave, Colorado Springs, CO 80906",
-      "dates": [
-        "2026-12-18",
-        "2026-12-19",
-        "2026-12-24"
-      ],
-      "time": "Dinner 7 PM · show 8 PM",
-      "price": "$90–$160 reported; verify ticket price",
-      "min_price": null,
-      "tags": [
-        "Indoors",
-        "Date night",
-        "Grandparents"
-      ],
-      "description": "A holiday dinner followed by live music and seasonal entertainment. The venue confirms December 18, 19 and 24; doors 6 PM, dinner 7 PM, show 8 PM. Check ticket availability.",
-      "source_url": "https://www.broadmoor.com/special-events/the-broadmoors-holiday-show",
-      "photo_url": "https://www.uncovercolorado.com/colorado-springs-christmas-events/",
-      "latitude": 38.790983873788,
-      "longitude": -104.850418644422,
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/USA_Colorado_Broadmoor_Back%282%29.JPG/960px-USA_Colorado_Broadmoor_Back%282%29.JPG",
-        "source_url": "https://commons.wikimedia.org/wiki/File:USA_Colorado_Broadmoor_Back(2).JPG",
-        "credit": "Keith Knapp · Broadmoor venue (2011) · resized",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "alt": "Broadmoor Hotel exterior, historical venue photograph"
-      },
-      "verified_on": "2026-12-18"
-    },
     {
       "id": "park",
       "title": "John Venezia Park",
       "venue": "John Venezia Community Park",
       "address": "3555 Briargate Pkwy, Colorado Springs, CO 80920",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -89,7 +31,7 @@
       "latitude": 38.96508,
       "longitude": -104.761279,
       "image": null,
-      "verified_on": "2026-12-18"
+      "verified_on": "2026-12-19"
     },
     {
       "id": "garden-of-the-gods",
@@ -97,7 +39,6 @@
       "venue": "Garden of the Gods Visitor & Nature Center",
       "address": "1805 N 30th St, Colorado Springs, CO 80904",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -120,7 +61,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-18"
+      "verified_on": "2026-12-19"
     },
     {
       "id": "santa",
@@ -146,7 +87,7 @@
       "latitude": 38.993796593972,
       "longitude": -104.806172756854,
       "image": null,
-      "verified_on": "2026-12-18"
+      "verified_on": "2026-12-19"
     },
     {
       "id": "gym",
@@ -157,21 +98,21 @@
         "2026-12-19"
       ],
       "time": "3–6 PM",
-      "price": "$20 / child · adults free",
-      "min_price": 20,
+      "price": "Check with venue",
+      "min_price": null,
       "tags": [
         "Indoors",
         "Infant/toddler",
         "Grandparents",
         "Family"
       ],
-      "description": "Indoor play and a relaxed private visit with Santa. Event listing advertises $20 per child and free adult entry; verify availability before attending. The official gym address is on Austin Bluffs Parkway.",
+      "description": "An indoor sensory-friendly Santa visit at We Rock the Spectrum. Check registration and pricing before going.",
       "source_url": "https://frontrangepeds.com/event/sensory-santa-visits-colorado-springs/",
       "photo_url": "https://werockthespectrumcoloradosprings.com/",
       "latitude": 38.897404,
       "longitude": -104.75018,
       "image": null,
-      "verified_on": "2026-12-18"
+      "verified_on": "2026-12-19"
     },
     {
       "id": "market",
@@ -179,7 +120,6 @@
       "venue": "Bancroft Park · Old Colorado City",
       "address": "2408 W Colorado Ave, Colorado Springs, CO 80904",
       "dates": [
-        "2026-12-18",
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
@@ -196,7 +136,7 @@
         "Family",
         "Date night"
       ],
-      "description": "Traditional German-style holiday market with vendor huts and a heated entertainment tent. Admission is free; food and shopping cost extra. Free shuttle from downtown December 19–20; parking fees may apply.",
+      "description": "Traditional German-style holiday market with vendor huts and a heated entertainment tent. Admission is free; food and shopping cost extra.",
       "source_url": "https://www.occchristkindlmarket.com/",
       "photo_url": "https://www.occchristkindlmarket.com/event-details/opening-ceremony-tree-lighting",
       "latitude": 38.846939028635,
@@ -209,7 +149,7 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "alt": "Bancroft Park historical venue photograph, not the current market"
       },
-      "verified_on": "2026-12-18"
+      "verified_on": "2026-12-19"
     },
     {
       "id": "money",
@@ -234,7 +174,7 @@
       "latitude": 38.845869120604,
       "longitude": -104.825285423931,
       "image": null,
-      "verified_on": "2026-12-18"
+      "verified_on": "2026-12-19"
     },
     {
       "id": "disney",
@@ -262,21 +202,10 @@
       "latitude": 38.788265077764,
       "longitude": -104.79424488954,
       "image": null,
-      "verified_on": "2026-12-18"
+      "verified_on": "2026-12-19"
     }
   ],
   "getaways": [
-    {
-      "id": "anaheim",
-      "title": "Disneyland getaway",
-      "venue": "Anaheim Majestic Garden Hotel",
-      "dates_label": "Jan 1–Mar 31, 2027",
-      "price": "From $119/night + $12 daily parking",
-      "description": "Advertised hotel promotion for stays Jan 1–Mar 31, 2027, with complimentary Disneyland shuttle. Taxes, tickets and availability are separate.",
-      "source_url": "https://majesticgardenhotel.com/specials/majestic-savings/",
-      "photo_url": "https://rare-gallery.com/852581-majestic-garden-hotel-usa-disneyland-parks-houses-california-.html",
-      "image": null
-    },
     {
       "id": "chicago",
       "title": "A Chicago escape",
@@ -287,36 +216,18 @@
       "source_url": "https://www.fourseasons.com/chicago/offers/windy-city-getaway/",
       "photo_url": "https://www.fourseasons.com/chicago/accommodations/",
       "image": null
-    },
-    {
-      "id": "stay",
-      "title": "Christmas Eve staycation",
-      "venue": "The Broadmoor",
-      "dates_label": "Thu, Dec 24",
-      "price": "From $705, double occupancy; taxes excluded",
-      "description": "One-night Christmas Eve package with tickets to the holiday dinner show. Resort charge included, taxes extra; limited availability.",
-      "source_url": "https://www.broadmoor.com/special-offers/classic-holiday",
-      "photo_url": "https://www.uncovercolorado.com/colorado-springs-christmas-events/",
-      "image": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/USA_Colorado_Broadmoor_Back%282%29.JPG/960px-USA_Colorado_Broadmoor_Back%282%29.JPG",
-        "source_url": "https://commons.wikimedia.org/wiki/File:USA_Colorado_Broadmoor_Back(2).JPG",
-        "credit": "Keith Knapp · Broadmoor venue (2011) · resized",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "alt": "Broadmoor Hotel exterior, historical venue photograph"
-      }
     }
   ],
   "weather": {
-    "date": "2026-12-18",
-    "summary": "Mostly sunny",
-    "high_f": 40,
-    "low_f": 30,
+    "date": "2026-12-19",
+    "summary": "Partly cloudy",
+    "high_f": 58,
+    "low_f": 35,
     "precip_percent": null,
     "wind": null,
     "source_name": "Weather Underground — Colorado Springs (80923)",
     "source_url": "https://www.wunderground.com/forecast/us/co/colorado-springs/80923",
-    "checked_at": "2026-12-18T17:02:43+00:00",
+    "checked_at": "2026-12-19T10:39:59-07:00",
     "issued_at": null,
     "status": "available",
     "zip_code": "80923"
