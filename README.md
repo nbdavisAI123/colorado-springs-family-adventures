@@ -14,13 +14,13 @@ A public, mobile-friendly guide to family activities and getaway ideas in Colora
 
 GitHub Pages deploys from **main / (root)**. No sign-in is required to use the public guide. The page displays venue addresses only, not private family information. Event dates, prices and availability should be confirmed with the linked source before visiting.
 
-## Daily research and update
+## Daily update
 
-The existing ChatGPT scheduled task **Fun things!** is configured for **9:00 AM every day in America/Denver (Mountain Time, including daylight saving time)**. It is responsible for researching current and upcoming family-friendly activities, nearby outings, and relevant getaway offers, and obtaining a same-day ZIP 80923 forecast.
+[Refresh family guide](https://github.com/nbdavisAI123/colorado-springs-family-adventures/actions/workflows/refresh.yml) is scheduled for 9 AM America/Denver daily, including daylight saving time. GitHub can queue runs. Use Run workflow on main to retry a failed day. A current feed with a forecast is preserved on reruns.
 
-The task is instructed to update only `data/events.json` on `main` through the connected GitHub integration, preserving repository history, the HTML and configuration. It uses source links, verification dates, actual published times and prices (or labels them unknown), and safe public venue information. It must not fabricate results, overwrite concurrent changes, or present an old forecast as today's. If a valid refresh cannot be produced or access fails, it should report the problem and retain the previous valid snapshot. The page labels older or unavailable feed information and retains a built-in fallback.
+The Python script checks curated source pages in `scripts/venues.json`, looks for family listings on Visit Colorado Springs, and requests the National Weather Service forecast for 80923. Calendar matches depend on source formatting and availability. Curated prices and hours require periodic review. No listings means the job fails and leaves the prior feed intact. If weather alone is missing, the panel displays an unavailable message.
 
-**Verification status (December 18, 2026):** an on-demand execution of the scheduled task's research and publishing instructions succeeded in the interactive conversation. The resulting [data-refresh commit](https://github.com/nbdavisAI123/colorado-springs-family-adventures/commit/6ee24023d7dc66b2b30a8139a07cea311b9ca9fa) deployed successfully and the public page and feed were checked. That test was not an independent unattended execution. The first unattended scheduled run of the updated research-and-publish task has **not yet been proven**; its next scheduled occurrence is December 19, 2026, at 9 AM MST. A successful future unattended run must be verified separately, rather than assumed from the schedule being enabled.
+Only `data/events.json` is committed by the job. It requests a Pages build and compares the served feed with the local file. This uses the built-in GitHub token with contents and Pages write access. No separate API keys are required.
 
 ## Weather: Colorado Springs 80923
 
@@ -39,7 +39,7 @@ Click **+ Interested** on an activity to save an independent snapshot in the sep
 
 ## Verify a refresh
 
-1. In the private scheduled-task history, confirm the 9 AM Mountain run actually executed and reported its research result, GitHub commit SHA, and publication status. A scheduled time or a successful research-only response is not proof of a public update.
+1. Check the Refresh family guide run and read any warnings about listings or weather.
 2. Check the [commit history on main](https://github.com/nbdavisAI123/colorado-springs-family-adventures/commits/main/) for a new daily refresh commit. Confirm its change is limited to `data/events.json` and its guide date and weather date match the local date. The weather ZIP must be 80923 and its actual source and retrieval timestamp must be present, or the source must be honestly labeled unavailable.
 3. Check [GitHub Actions / Pages deployment](https://github.com/nbdavisAI123/colorado-springs-family-adventures/actions) for a successful deployment of that commit. A push alone does not establish successful deployment.
 4. Open the [public JSON feed](https://nbdavisai123.github.io/colorado-springs-family-adventures/data/events.json) and the [live guide](https://nbdavisai123.github.io/colorado-springs-family-adventures/). Reload or add a cache-busting query string if necessary. Compare the published JSON to the committed version, confirm activity cards and weather source/date/retrieval time render, and confirm the map and filters work. If the refresh failed or is pending, do not report it as current.
