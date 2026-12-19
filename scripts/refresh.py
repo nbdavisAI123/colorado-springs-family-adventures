@@ -4,6 +4,7 @@ import json
 import re
 import time
 import sys
+import os
 from datetime import datetime, date, timedelta
 from html.parser import HTMLParser
 from pathlib import Path
@@ -181,4 +182,10 @@ if __name__ == "__main__":
         if datetime.now(ZONE).date() != DAY:
             raise RuntimeError("Date changed during refresh")
         FEED.write_text(json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False) + "\n")
+    elif os.getenv("GITHUB_EVENT_NAME") == "push":
+        preview = refresh(dict(data))
+        print("Live source test (preserving today's published feed):",
+              len(preview["events"]), "activities,",
+              sum(e["id"].startswith("cos-") for e in preview["events"]), "calendar matches,",
+              preview["weather"]["status"], "weather")
     print(TODAY, len(data["events"]), "events", data["weather"]["status"])
