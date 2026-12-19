@@ -65,6 +65,7 @@ class Page(HTMLParser):
     def __init__(self, html):
         super().__init__()
         self.links, self.parts, self.heading = [], [], []
+        self.after_heading = []
         self.hidden = self.title = False
         self.feed(html)
         self.text = " ".join(" ".join(self.parts).split())
@@ -91,14 +92,16 @@ class Page(HTMLParser):
             self.parts.append(value)
             if self.title:
                 self.heading.append(value)
+            elif self.heading:
+                self.after_heading.append(value)
 
 
 def visitor_event(url, page):
     title = page.name
     if not title or len(title) > 100 or re.search(r"[<>@]|https?://|21\+|adults only|cancel[el]*d|sold out", title, re.I):
         return
-    details = page.text.partition(title)[2][:1600]
-    if not re.search(r"\b(famil\w*|children|kids?|all ages|toddler\w*|storytime|youth|puppet\w*|santa)\b", title + " " + details, re.I):
+    details = " ".join(" ".join(page.after_heading).split())[:1600]
+    if not re.search(r"\b(holiday market|zoo|museum|famil\w*|children|kids?|all ages|toddler\w*|storytime|youth|puppet\w*|santa)\b", title + " " + details, re.I):
         return
     if re.search(r"21\+|adults only|cancelled|canceled|sold out|private residence|ages 18|18\+", details, re.I):
         return
@@ -147,14 +150,13 @@ def refresh(data):
         events.append(dict(e, dates=dates, verified_on=TODAY))
     links = list(dict.fromkeys(Page(get(BASE)).links))
     print("VisitCOS event links", len(links))
-    for url in links[:22]:
+    categories = {"this-weekend", "annual", "holidays", "live-music-concerts", "free-events"}
+    for url in [u for u in links if u.rstrip("/").split("/")[-1] not in categories][:28]:
         if len(events) >= 30 or any(e["source_url"].rstrip("/") == url.rstrip("/") for e in events):
             continue
         time.sleep(0.6)
         try:
             detail = Page(get(url))
-            if os.getenv("GITHUB_EVENT_NAME") == "push":
-                print("Calendar", url, repr(detail.name[:90]), repr(detail.text.partition(detail.name)[2][:125] if detail.name else "missing heading"))
             item = visitor_event(url, detail)
         except ValueError:
             continue
@@ -162,6 +164,7 @@ def refresh(data):
                             (e["title"].casefold() == item["title"].casefold() or
                              e["address"].split()[0] == item["address"].split()[0] and e["address"][-5:] == item["address"][-5:])
                             for e in events):
+            print("Matched public listing", url)
             events.append(item)
     if not any(e["id"].startswith("cos-") for e in events):
         print("::warning::No new qualifying Visit COS listings. Check calendar format.")
