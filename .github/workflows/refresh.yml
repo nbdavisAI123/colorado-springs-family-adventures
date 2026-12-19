@@ -1,0 +1,52 @@
+name: Refresh family guide
+on:
+  schedule:
+    - cron: '0 9 * * *'
+      timezone: 'America/Denver'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/refresh.py']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: daily-family-guide
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Collect and validate public listings and forecast
+        run: python3 scripts/refresh.py
+      - name: Publish only the feed and request a Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! git diff --quiet -- data/events.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- data/events.json
+            git commit -m "Refresh public family activities $(TZ=America/Denver date +%F)"
+            gh auth setup-git
+            git push origin HEAD:main
+          fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+      - name: Verify public snapshot
+        run: |
+          for attempt in {1..24}; do
+            if curl -fsSL --max-time 12 "https://nbdavisai123.github.io/colorado-springs-family-adventures/data/events.json?v=$(git rev-parse HEAD)-$attempt" | cmp -s - data/events.json; then
+              echo "Published $(git rev-parse HEAD)"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::Public feed did not match the committed snapshot"
+          exit 1
