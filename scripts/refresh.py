@@ -181,6 +181,7 @@ def refresh(data):
 
 
 if __name__ == "__main__":
+    print("Refresh check", TODAY, os.getenv("GITHUB_EVENT_NAME", "local"))
     data = json.loads(FEED.read_text())
     if data["as_of"] > TODAY or data["schema_version"] != 1:
         raise ValueError("Unexpected feed version or date")
