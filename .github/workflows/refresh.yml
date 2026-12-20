@@ -1,7 +1,7 @@
 name: Refresh family guide
 on:
   schedule:
-    - cron: '0 9 * * *'
+    - cron: '0,17,47 9 * * *'
       timezone: 'America/Denver'
   workflow_dispatch:
   push:
