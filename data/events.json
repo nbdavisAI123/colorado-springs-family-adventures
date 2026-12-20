@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "city": "Colorado Springs, CO",
   "timezone": "America/Denver",
   "events": [
@@ -10,12 +10,14 @@
       "venue": "John Venezia Community Park",
       "address": "3555 Briargate Pkwy, Colorado Springs, CO 80920",
       "dates": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
       ],
       "time": "5 AM–10 PM · daylight recommended",
       "price": "Free",
@@ -31,22 +33,24 @@
       "latitude": 38.96508,
       "longitude": -104.761279,
       "image": null,
-      "verified_on": "2026-12-19"
+      "verified_on": "2026-12-20"
     },
     {
       "id": "garden-of-the-gods",
-      "title": "Garden of the Gods winter outing",
+      "title": "Garden of the Gods scenic outing",
       "venue": "Garden of the Gods Visitor & Nature Center",
       "address": "1805 N 30th St, Colorado Springs, CO 80904",
       "dates": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
       ],
-      "time": "Park 5 AM–9 PM; visitor center 9 AM–5 PM",
+      "time": "Daylight recommended · check seasonal park hours",
       "price": "Free",
       "min_price": 0,
       "tags": [
@@ -55,64 +59,13 @@
         "Grandparents",
         "Family"
       ],
-      "description": "A scenic drive or short daylight walk among red rock formations. Leashed dogs are permitted in the park; check trail conditions and weather before setting out.",
+      "description": "Explore the red rock formations by car or on foot. Visitor center hours vary and it closes on Thanksgiving, Christmas and New Year's Day.",
       "source_url": "https://gardenofgods.com/park-info/",
       "photo_url": "https://gardenofgods.com/",
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-19"
-    },
-    {
-      "id": "santa",
-      "title": "Meet Santa & Mrs. Claus",
-      "venue": "SCHEELS",
-      "address": "1226 Interquest Pkwy, Colorado Springs, CO 80921",
-      "dates": [
-        "2026-12-19",
-        "2026-12-20"
-      ],
-      "time": "Sat 10:30 AM–1:30 PM · Sun 1–4 PM",
-      "price": "Free; registration required",
-      "min_price": 0,
-      "tags": [
-        "Indoors",
-        "Infant/toddler",
-        "Grandparents",
-        "Family"
-      ],
-      "description": "Meet Santa and Mrs. Claus at Wildlife Mountain. Saturday 10:30 AM–1:30 PM or Sunday 1–4 PM, with timed registration and limited places; confirm available slots.",
-      "source_url": "https://www.scheels.com/p/EVENTS-CS-SANTAMRS-CMAS26",
-      "photo_url": "https://www.spanglersubaru.com/reindeer-photoshoot",
-      "latitude": 38.993796593972,
-      "longitude": -104.806172756854,
-      "image": null,
-      "verified_on": "2026-12-19"
-    },
-    {
-      "id": "gym",
-      "title": "Sensory-friendly Santa & open play",
-      "venue": "We Rock the Spectrum",
-      "address": "4412 Austin Bluffs Pkwy, Colorado Springs, CO 80918",
-      "dates": [
-        "2026-12-19"
-      ],
-      "time": "3–6 PM",
-      "price": "Check with venue",
-      "min_price": null,
-      "tags": [
-        "Indoors",
-        "Infant/toddler",
-        "Grandparents",
-        "Family"
-      ],
-      "description": "An indoor sensory-friendly Santa visit at We Rock the Spectrum. Check registration and pricing before going.",
-      "source_url": "https://frontrangepeds.com/event/sensory-santa-visits-colorado-springs/",
-      "photo_url": "https://werockthespectrumcoloradosprings.com/",
-      "latitude": 38.897404,
-      "longitude": -104.75018,
-      "image": null,
-      "verified_on": "2026-12-19"
+      "verified_on": "2026-12-20"
     },
     {
       "id": "market",
@@ -120,7 +73,6 @@
       "venue": "Bancroft Park · Old Colorado City",
       "address": "2408 W Colorado Ave, Colorado Springs, CO 80904",
       "dates": [
-        "2026-12-19",
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
@@ -149,7 +101,205 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "alt": "Bancroft Park historical venue photograph, not the current market"
       },
-      "verified_on": "2026-12-19"
+      "verified_on": "2026-12-20"
+    },
+    {
+      "id": "cos-63a16fded95869",
+      "title": "Cozy Coach and Holly Jolly Christmas Trolley Tours for Downtown Colorado Springs",
+      "address": "115 E. Platte Ave., Colorado Springs, CO 80903",
+      "venue": "115 E. Platte Ave.",
+      "dates": [
+        "2026-12-20"
+      ],
+      "time": "12:00 AM –11:55 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/cozy-coach-and-holly-jolly-christmas-trolley-tours-for-downtown-colorado-springs/",
+      "photo_url": "https://www.visitcos.com/events/cozy-coach-and-holly-jolly-christmas-trolley-tours-for-downtown-colorado-springs/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-20"
+    },
+    {
+      "id": "cos-404eecc2eea715",
+      "title": "'A Legacy of Victory: U.S. Olympic Decathletes'",
+      "address": "200 S. Sierra Madre Street, Colorado Springs, CO 80903",
+      "venue": "200 S. Sierra Madre Street",
+      "dates": [
+        "2026-12-20"
+      ],
+      "time": "10:00 AM –5:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/a-legacy-of-victory-us-olympic-decathletes/",
+      "photo_url": "https://www.visitcos.com/events/a-legacy-of-victory-us-olympic-decathletes/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-20"
+    },
+    {
+      "id": "cos-bea54d7857a131",
+      "title": "Geology in the Ecosystem Guided Hike",
+      "address": "410 JL Ranch Heights, Colorado Springs, CO 80926",
+      "venue": "410 JL Ranch Heights",
+      "dates": [
+        "2026-12-20"
+      ],
+      "time": "10:00 AM –12:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/geology-in-the-ecosystem-guided-hike-2/",
+      "photo_url": "https://www.visitcos.com/events/geology-in-the-ecosystem-guided-hike-2/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-20"
+    },
+    {
+      "id": "cos-d5605bc172f942",
+      "title": "“All Things Heaven and Earth” and Group Fundraiser",
+      "address": "2217 E Platte Ave, Colorado Springs, CO 80909",
+      "venue": "2217 E Platte Ave",
+      "dates": [
+        "2026-12-20"
+      ],
+      "time": "12:00 PM –4:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/all-things-heaven-and-earth-and-group-fundraiser/",
+      "photo_url": "https://www.visitcos.com/events/all-things-heaven-and-earth-and-group-fundraiser/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-20"
+    },
+    {
+      "id": "cos-4e7022a6b1cdd9",
+      "title": "Christmas Symphony",
+      "address": "190 South Cascade Avenue, Colorado Springs, CO 80903",
+      "venue": "190 South Cascade Avenue",
+      "dates": [
+        "2026-12-20"
+      ],
+      "time": "2:00 PM –4:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/christmas-symphony/",
+      "photo_url": "https://www.visitcos.com/events/christmas-symphony/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-20"
+    },
+    {
+      "id": "cos-d3c8b7d1f1efad",
+      "title": "Irving Berlin’s White Christmas",
+      "address": "30 West Dale Street, Colorado Springs, CO 80903",
+      "venue": "30 West Dale Street",
+      "dates": [
+        "2026-12-20"
+      ],
+      "time": "2:00 PM –4:30 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/irving-berlins-white-christmas/",
+      "photo_url": "https://www.visitcos.com/events/irving-berlins-white-christmas/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-20"
+    },
+    {
+      "id": "cos-baf10a21423b2d",
+      "title": "Simpich Marionettes Present \"Miracle at The MAJESTIC\"",
+      "address": "21 Broadmoor Avenue, Colorado Springs, CO 80906",
+      "venue": "21 Broadmoor Avenue",
+      "dates": [
+        "2026-12-20"
+      ],
+      "time": "2:30 PM –4:30 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/simpich-marionettes-present-miracle-at-the-majestic/",
+      "photo_url": "https://www.visitcos.com/events/simpich-marionettes-present-miracle-at-the-majestic/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-20"
+    },
+    {
+      "id": "cos-4c08bb076b05f3",
+      "title": "Pikes Peak Philharmonic 'Holiday Tales' Concert",
+      "address": "5225 N Nevada Ave, Colorado Springs, CO 80918",
+      "venue": "5225 N Nevada Ave",
+      "dates": [
+        "2026-12-20"
+      ],
+      "time": "3:00 PM –5:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/pikes-peak-philharmonic-holiday-tales-concert/",
+      "photo_url": "https://www.visitcos.com/events/pikes-peak-philharmonic-holiday-tales-concert/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-20"
+    },
+    {
+      "id": "cos-9e650e554773f8",
+      "title": "Trombone Christmas Colorado Springs 2026",
+      "address": "12530 Black Forest Rd., Colorado Springs, CO 80908",
+      "venue": "12530 Black Forest Rd.",
+      "dates": [
+        "2026-12-20"
+      ],
+      "time": "4:00 PM –5:15 PM",
+      "price": "Free",
+      "min_price": 0,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/trombone-christmas-colorado-springs-2026/",
+      "photo_url": "https://www.visitcos.com/events/trombone-christmas-colorado-springs-2026/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-20"
     },
     {
       "id": "money",
@@ -174,7 +324,7 @@
       "latitude": 38.845869120604,
       "longitude": -104.825285423931,
       "image": null,
-      "verified_on": "2026-12-19"
+      "verified_on": "2026-12-20"
     },
     {
       "id": "disney",
@@ -202,7 +352,7 @@
       "latitude": 38.788265077764,
       "longitude": -104.79424488954,
       "image": null,
-      "verified_on": "2026-12-19"
+      "verified_on": "2026-12-20"
     }
   ],
   "getaways": [
@@ -219,17 +369,17 @@
     }
   ],
   "weather": {
-    "date": "2026-12-19",
-    "summary": "Partly cloudy",
-    "high_f": 58,
-    "low_f": 35,
-    "precip_percent": null,
-    "wind": null,
-    "source_name": "Weather Underground — Colorado Springs (80923)",
-    "source_url": "https://www.wunderground.com/forecast/us/co/colorado-springs/80923",
-    "checked_at": "2026-12-19T10:39:59-07:00",
-    "issued_at": null,
+    "date": "2026-12-20",
+    "zip_code": "80923",
     "status": "available",
-    "zip_code": "80923"
+    "summary": "Mostly Cloudy",
+    "high_f": 58,
+    "low_f": 33,
+    "wind": "SSW 0 to 10 mph",
+    "precip_percent": 0,
+    "issued_at": null,
+    "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.926735&lon=-104.714341",
+    "source_name": "National Weather Service (80923)",
+    "checked_at": "2026-12-20T10:28:42-07:00"
   }
 }
