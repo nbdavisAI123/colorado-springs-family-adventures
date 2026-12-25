@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "city": "Colorado Springs, CO",
   "timezone": "America/Denver",
   "events": [
@@ -10,14 +10,14 @@
       "venue": "John Venezia Community Park",
       "address": "3555 Briargate Pkwy, Colorado Springs, CO 80920",
       "dates": [
-        "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "time": "5 AM–10 PM · daylight recommended",
       "price": "Free",
@@ -33,7 +33,7 @@
       "latitude": 38.96508,
       "longitude": -104.761279,
       "image": null,
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-25"
     },
     {
       "id": "garden-of-the-gods",
@@ -41,14 +41,14 @@
       "venue": "Garden of the Gods Visitor & Nature Center",
       "address": "1805 N 30th St, Colorado Springs, CO 80904",
       "dates": [
-        "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
       "time": "Daylight recommended · check seasonal park hours",
       "price": "Free",
@@ -65,7 +65,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-25"
     },
     {
       "id": "cos-63a16fded95869",
@@ -73,7 +73,7 @@
       "address": "115 E. Platte Ave., Colorado Springs, CO 80903",
       "venue": "115 E. Platte Ave.",
       "dates": [
-        "2026-12-24"
+        "2026-12-25"
       ],
       "time": "12:00 AM –11:55 PM",
       "price": "Check listing for pricing",
@@ -87,7 +87,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-25"
     },
     {
       "id": "cos-e79ff8a68594c1",
@@ -95,7 +95,7 @@
       "address": "30 West Dale Street, Colorado Springs, CO 80903",
       "venue": "30 West Dale Street",
       "dates": [
-        "2026-12-24"
+        "2026-12-25"
       ],
       "time": "10:00 AM –5:00 PM",
       "price": "Check listing for pricing",
@@ -109,7 +109,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-25"
     },
     {
       "id": "cos-404eecc2eea715",
@@ -117,7 +117,7 @@
       "address": "200 S. Sierra Madre Street, Colorado Springs, CO 80903",
       "venue": "200 S. Sierra Madre Street",
       "dates": [
-        "2026-12-24"
+        "2026-12-25"
       ],
       "time": "10:00 AM –5:00 PM",
       "price": "Check listing for pricing",
@@ -131,7 +131,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-25"
     },
     {
       "id": "cos-64b7aef0588b72",
@@ -139,9 +139,9 @@
       "address": "2752 W. Colorado Ave, Colorado Springs, CO 80904",
       "venue": "2752 W. Colorado Ave",
       "dates": [
-        "2026-12-24"
+        "2026-12-25"
       ],
-      "time": "12:00 PM –5:00 PM",
+      "time": "10:00 AM –5:00 PM",
       "price": "Free",
       "min_price": 0,
       "tags": [
@@ -153,51 +153,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-24"
-    },
-    {
-      "id": "cos-ecdf33eef6c13c",
-      "title": "Christmas Eve Sound Bath Sanctuary",
-      "address": "76 S Sierra Madre St suite c, Colorado Springs, CO 80903",
-      "venue": "76 S Sierra Madre St suite c",
-      "dates": [
-        "2026-12-24"
-      ],
-      "time": "6:00 PM –7:30 PM",
-      "price": "Check listing for pricing",
-      "min_price": null,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/christmas-eve-sound-bath-sanctuary/",
-      "photo_url": "https://www.visitcos.com/events/christmas-eve-sound-bath-sanctuary/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-24"
-    },
-    {
-      "id": "cos-5a6df136bc4c75",
-      "title": "Weekly Music Bingo",
-      "address": "2207 Bott Ave, Colorado Springs, CO 80904",
-      "venue": "2207 Bott Ave",
-      "dates": [
-        "2026-12-24"
-      ],
-      "time": "6:30 PM –8:30 PM",
-      "price": "Check listing for pricing",
-      "min_price": null,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/weekly-music-bingo/",
-      "photo_url": "https://www.visitcos.com/events/weekly-music-bingo/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-25"
     },
     {
       "id": "cos-3358ea2827c9a9",
@@ -219,7 +175,117 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-25"
+    },
+    {
+      "id": "cos-fa114ae3956c4f",
+      "title": "Marking Time: Commemorating the Past in the Pikes Peak Region",
+      "address": "215 S. Tejon Street, Colorado Springs, CO 80903",
+      "venue": "215 S. Tejon Street",
+      "dates": [
+        "2026-12-26"
+      ],
+      "time": "11:00 AM –12:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/marking-time-commemorating-the-past-in-the-pikes-peak-region/",
+      "photo_url": "https://www.visitcos.com/events/marking-time-commemorating-the-past-in-the-pikes-peak-region/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-25"
+    },
+    {
+      "id": "cos-d5605bc172f942",
+      "title": "“All Things Heaven and Earth” and Group Fundraiser",
+      "address": "2217 E Platte Ave, Colorado Springs, CO 80909",
+      "venue": "2217 E Platte Ave",
+      "dates": [
+        "2026-12-26"
+      ],
+      "time": "11:00 AM –4:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/all-things-heaven-and-earth-and-group-fundraiser/",
+      "photo_url": "https://www.visitcos.com/events/all-things-heaven-and-earth-and-group-fundraiser/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-25"
+    },
+    {
+      "id": "cos-75e32a6a3f8b53",
+      "title": "Home for the Holidays: A Sound Bath to Rest & Reconnect",
+      "address": "76 S Sierra Madre St suite c, Colorado Springs, CO 80903",
+      "venue": "76 S Sierra Madre St suite c",
+      "dates": [
+        "2026-12-26"
+      ],
+      "time": "2:00 PM –3:30 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/home-for-the-holidays-a-sound-bath-to-rest-reconnect/",
+      "photo_url": "https://www.visitcos.com/events/home-for-the-holidays-a-sound-bath-to-rest-reconnect/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-25"
+    },
+    {
+      "id": "cos-6b2a8af0af5045",
+      "title": "Cheyenne Mountain History",
+      "address": "410 JL Ranch Heights, Colorado Springs, CO 80926",
+      "venue": "410 JL Ranch Heights",
+      "dates": [
+        "2026-12-26"
+      ],
+      "time": "3:00 PM –4:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/cheyenne-mountain-history-2/",
+      "photo_url": "https://www.visitcos.com/events/cheyenne-mountain-history-2/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-25"
+    },
+    {
+      "id": "cos-4e761cfc238e5f",
+      "title": "Taproom Sessions with Annette and Doug Conlon",
+      "address": "2727 N. Cascade Avenue, Colorado Springs, CO 80907",
+      "venue": "2727 N. Cascade Avenue",
+      "dates": [
+        "2026-12-26"
+      ],
+      "time": "6:00 PM –8:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/taproom-sessions-with-annette-and-doug-conlon/",
+      "photo_url": "https://www.visitcos.com/events/taproom-sessions-with-annette-and-doug-conlon/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-25"
     },
     {
       "id": "disney",
@@ -247,7 +313,7 @@
       "latitude": 38.788265077764,
       "longitude": -104.79424488954,
       "image": null,
-      "verified_on": "2026-12-24"
+      "verified_on": "2026-12-25"
     }
   ],
   "getaways": [
@@ -264,17 +330,17 @@
     }
   ],
   "weather": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "zip_code": "80923",
     "status": "available",
-    "summary": "Sunny",
-    "high_f": 38,
-    "low_f": 20,
-    "wind": "SSW 5 mph",
-    "precip_percent": 0,
+    "summary": "Partly Sunny",
+    "high_f": 49,
+    "low_f": 23,
+    "wind": "S 5 mph",
+    "precip_percent": 1,
     "issued_at": null,
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.926735&lon=-104.714341",
     "source_name": "National Weather Service (80923)",
-    "checked_at": "2026-12-24T14:12:18-07:00"
+    "checked_at": "2026-12-25T14:13:13-07:00"
   }
 }
