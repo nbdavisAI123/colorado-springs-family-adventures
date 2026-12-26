@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "city": "Colorado Springs, CO",
   "timezone": "America/Denver",
   "events": [
@@ -10,14 +10,14 @@
       "venue": "John Venezia Community Park",
       "address": "3555 Briargate Pkwy, Colorado Springs, CO 80920",
       "dates": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "time": "5 AM–10 PM · daylight recommended",
       "price": "Free",
@@ -33,7 +33,7 @@
       "latitude": 38.96508,
       "longitude": -104.761279,
       "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
     },
     {
       "id": "garden-of-the-gods",
@@ -41,14 +41,14 @@
       "venue": "Garden of the Gods Visitor & Nature Center",
       "address": "1805 N 30th St, Colorado Springs, CO 80904",
       "dates": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
-        "2027-01-01"
+        "2027-01-01",
+        "2027-01-02"
       ],
       "time": "Daylight recommended · check seasonal park hours",
       "price": "Free",
@@ -65,7 +65,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
     },
     {
       "id": "cos-63a16fded95869",
@@ -73,7 +73,7 @@
       "address": "115 E. Platte Ave., Colorado Springs, CO 80903",
       "venue": "115 E. Platte Ave.",
       "dates": [
-        "2026-12-25"
+        "2026-12-26"
       ],
       "time": "12:00 AM –11:55 PM",
       "price": "Check listing for pricing",
@@ -87,7 +87,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
     },
     {
       "id": "cos-e79ff8a68594c1",
@@ -95,7 +95,7 @@
       "address": "30 West Dale Street, Colorado Springs, CO 80903",
       "venue": "30 West Dale Street",
       "dates": [
-        "2026-12-25"
+        "2026-12-26"
       ],
       "time": "10:00 AM –5:00 PM",
       "price": "Check listing for pricing",
@@ -109,7 +109,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
     },
     {
       "id": "cos-404eecc2eea715",
@@ -117,7 +117,7 @@
       "address": "200 S. Sierra Madre Street, Colorado Springs, CO 80903",
       "venue": "200 S. Sierra Madre Street",
       "dates": [
-        "2026-12-25"
+        "2026-12-26"
       ],
       "time": "10:00 AM –5:00 PM",
       "price": "Check listing for pricing",
@@ -131,51 +131,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-25"
-    },
-    {
-      "id": "cos-64b7aef0588b72",
-      "title": "Per Annum 2026: A Holiday Exhibit at Surface Gallery",
-      "address": "2752 W. Colorado Ave, Colorado Springs, CO 80904",
-      "venue": "2752 W. Colorado Ave",
-      "dates": [
-        "2026-12-25"
-      ],
-      "time": "10:00 AM –5:00 PM",
-      "price": "Free",
-      "min_price": 0,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/per-annum-2026-a-holiday-exhibit-at-surface-gallery/",
-      "photo_url": "https://www.visitcos.com/events/per-annum-2026-a-holiday-exhibit-at-surface-gallery/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-25"
-    },
-    {
-      "id": "cos-3358ea2827c9a9",
-      "title": "Electric Safari",
-      "address": "4250 Cheyenne Mountain Zoo Rd, Colorado Springs, CO 80906",
-      "venue": "4250 Cheyenne Mountain Zoo Rd",
-      "dates": [
-        "2026-12-25"
-      ],
-      "time": "5:00 PM –8:30 PM",
-      "price": "Check listing for pricing",
-      "min_price": null,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/electric-safari/",
-      "photo_url": "https://www.visitcos.com/events/electric-safari/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
     },
     {
       "id": "cos-fa114ae3956c4f",
@@ -197,7 +153,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
     },
     {
       "id": "cos-d5605bc172f942",
@@ -219,7 +175,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
     },
     {
       "id": "cos-75e32a6a3f8b53",
@@ -241,7 +197,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
     },
     {
       "id": "cos-6b2a8af0af5045",
@@ -263,7 +219,29 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
+    },
+    {
+      "id": "cos-3358ea2827c9a9",
+      "title": "Electric Safari",
+      "address": "4250 Cheyenne Mountain Zoo Rd, Colorado Springs, CO 80906",
+      "venue": "4250 Cheyenne Mountain Zoo Rd",
+      "dates": [
+        "2026-12-26"
+      ],
+      "time": "5:00 PM –8:30 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/electric-safari/",
+      "photo_url": "https://www.visitcos.com/events/electric-safari/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-26"
     },
     {
       "id": "cos-4e761cfc238e5f",
@@ -285,7 +263,29 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
+    },
+    {
+      "id": "cos-baa5045c6ed12a",
+      "title": "Todd Williams Holiday Jazz at the Lounge",
+      "address": "401 n tejon st, Colorado Springs, CO 80904",
+      "venue": "401 n tejon st",
+      "dates": [
+        "2026-12-26"
+      ],
+      "time": "6:00 PM –9:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/todd-williams-holiday-jazz-at-the-lounge/",
+      "photo_url": "https://www.visitcos.com/events/todd-williams-holiday-jazz-at-the-lounge/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-26"
     },
     {
       "id": "disney",
@@ -313,7 +313,7 @@
       "latitude": 38.788265077764,
       "longitude": -104.79424488954,
       "image": null,
-      "verified_on": "2026-12-25"
+      "verified_on": "2026-12-26"
     }
   ],
   "getaways": [
@@ -330,17 +330,17 @@
     }
   ],
   "weather": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "zip_code": "80923",
     "status": "available",
-    "summary": "Partly Sunny",
-    "high_f": 49,
-    "low_f": 23,
-    "wind": "S 5 mph",
-    "precip_percent": 1,
+    "summary": "Sunny",
+    "high_f": 40,
+    "low_f": 21,
+    "wind": "N 0 to 15 mph",
+    "precip_percent": 0,
     "issued_at": null,
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.926735&lon=-104.714341",
     "source_name": "National Weather Service (80923)",
-    "checked_at": "2026-12-25T14:13:13-07:00"
+    "checked_at": "2026-12-26T12:59:34-07:00"
   }
 }
