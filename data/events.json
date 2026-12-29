@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "city": "Colorado Springs, CO",
   "timezone": "America/Denver",
   "events": [
@@ -10,14 +10,14 @@
       "venue": "John Venezia Community Park",
       "address": "3555 Briargate Pkwy, Colorado Springs, CO 80920",
       "dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-04"
+        "2027-01-04",
+        "2027-01-05"
       ],
       "time": "5 AM–10 PM · daylight recommended",
       "price": "Free",
@@ -33,7 +33,7 @@
       "latitude": 38.96508,
       "longitude": -104.761279,
       "image": null,
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-29"
     },
     {
       "id": "garden-of-the-gods",
@@ -41,14 +41,14 @@
       "venue": "Garden of the Gods Visitor & Nature Center",
       "address": "1805 N 30th St, Colorado Springs, CO 80904",
       "dates": [
-        "2026-12-28",
         "2026-12-29",
         "2026-12-30",
         "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
-        "2027-01-04"
+        "2027-01-04",
+        "2027-01-05"
       ],
       "time": "Daylight recommended · check seasonal park hours",
       "price": "Free",
@@ -65,29 +65,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-28"
-    },
-    {
-      "id": "cos-3358ea2827c9a9",
-      "title": "Electric Safari",
-      "address": "4250 Cheyenne Mountain Zoo Rd, Colorado Springs, CO 80906",
-      "venue": "4250 Cheyenne Mountain Zoo Rd",
-      "dates": [
-        "2026-12-29"
-      ],
-      "time": "5:00 PM –8:30 PM",
-      "price": "Check listing for pricing",
-      "min_price": null,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/electric-safari/",
-      "photo_url": "https://www.visitcos.com/events/electric-safari/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-29"
     },
     {
       "id": "cos-64b7aef0588b72",
@@ -109,7 +87,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-29"
     },
     {
       "id": "cos-fa114ae3956c4f",
@@ -131,7 +109,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-29"
     },
     {
       "id": "cos-b34f95f14d5e8e",
@@ -153,7 +131,29 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-29"
+    },
+    {
+      "id": "cos-3358ea2827c9a9",
+      "title": "Electric Safari",
+      "address": "4250 Cheyenne Mountain Zoo Rd, Colorado Springs, CO 80906",
+      "venue": "4250 Cheyenne Mountain Zoo Rd",
+      "dates": [
+        "2026-12-29"
+      ],
+      "time": "5:00 PM –8:30 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/electric-safari/",
+      "photo_url": "https://www.visitcos.com/events/electric-safari/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2026-12-29"
     },
     {
       "id": "cos-01f393d6647e9a",
@@ -175,7 +175,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-29"
     },
     {
       "id": "cos-e79ff8a68594c1",
@@ -197,7 +197,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-29"
     },
     {
       "id": "cos-94bae585b1ef72",
@@ -219,95 +219,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-28"
-    },
-    {
-      "id": "cos-a70e44523f5b8b",
-      "title": "Weekly Trivia",
-      "address": "2207 Bott Ave, Colorado Springs, CO 80904",
-      "venue": "2207 Bott Ave",
-      "dates": [
-        "2026-12-30"
-      ],
-      "time": "6:30 PM –9:00 PM",
-      "price": "Check listing for pricing",
-      "min_price": null,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/weekly-trivia/",
-      "photo_url": "https://www.visitcos.com/events/weekly-trivia/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-28"
-    },
-    {
-      "id": "cos-404eecc2eea715",
-      "title": "'A Legacy of Victory: U.S. Olympic Decathletes'",
-      "address": "200 S. Sierra Madre Street, Colorado Springs, CO 80903",
-      "venue": "200 S. Sierra Madre Street",
-      "dates": [
-        "2026-12-31"
-      ],
-      "time": "10:00 AM –5:00 PM",
-      "price": "Check listing for pricing",
-      "min_price": null,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/a-legacy-of-victory-us-olympic-decathletes/",
-      "photo_url": "https://www.visitcos.com/events/a-legacy-of-victory-us-olympic-decathletes/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-28"
-    },
-    {
-      "id": "cos-63a16fded95869",
-      "title": "Cozy Coach and Holly Jolly Christmas Trolley Tours for Downtown Colorado Springs",
-      "address": "115 E. Platte Ave., Colorado Springs, CO 80903",
-      "venue": "115 E. Platte Ave.",
-      "dates": [
-        "2026-12-31"
-      ],
-      "time": "12:00 AM –11:55 PM",
-      "price": "Check listing for pricing",
-      "min_price": null,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/cozy-coach-and-holly-jolly-christmas-trolley-tours-for-downtown-colorado-springs/",
-      "photo_url": "https://www.visitcos.com/events/cozy-coach-and-holly-jolly-christmas-trolley-tours-for-downtown-colorado-springs/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-28"
-    },
-    {
-      "id": "cos-90da7f0707eaa1",
-      "title": "Last Sunset of 2026 Hike",
-      "address": "410 JL Ranch Heights, Colorado Springs, CO 80926",
-      "venue": "410 JL Ranch Heights",
-      "dates": [
-        "2026-12-31"
-      ],
-      "time": "3:50 PM –4:30 PM",
-      "price": "Check listing for pricing",
-      "min_price": null,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/last-sunset-of-2026-hike/",
-      "photo_url": "https://www.visitcos.com/events/last-sunset-of-2026-hike/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-29"
     },
     {
       "id": "disney",
@@ -335,7 +247,7 @@
       "latitude": 38.788265077764,
       "longitude": -104.79424488954,
       "image": null,
-      "verified_on": "2026-12-28"
+      "verified_on": "2026-12-29"
     }
   ],
   "getaways": [
@@ -352,17 +264,17 @@
     }
   ],
   "weather": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "zip_code": "80923",
     "status": "available",
-    "summary": "Sunny",
-    "high_f": 39,
-    "low_f": 19,
-    "wind": "S 5 to 10 mph",
+    "summary": "Partly Sunny",
+    "high_f": 48,
+    "low_f": 26,
+    "wind": "WSW 5 mph",
     "precip_percent": 0,
     "issued_at": null,
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.926735&lon=-104.714341",
     "source_name": "National Weather Service (80923)",
-    "checked_at": "2026-12-28T17:33:55-07:00"
+    "checked_at": "2026-12-29T15:06:13-07:00"
   }
 }
