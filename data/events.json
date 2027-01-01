@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "city": "Colorado Springs, CO",
   "timezone": "America/Denver",
   "events": [
@@ -10,14 +10,14 @@
       "venue": "John Venezia Community Park",
       "address": "3555 Briargate Pkwy, Colorado Springs, CO 80920",
       "dates": [
-        "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
         "2027-01-05",
         "2027-01-06",
-        "2027-01-07"
+        "2027-01-07",
+        "2027-01-08"
       ],
       "time": "5 AM–10 PM · daylight recommended",
       "price": "Free",
@@ -33,7 +33,7 @@
       "latitude": 38.96508,
       "longitude": -104.761279,
       "image": null,
-      "verified_on": "2026-12-31"
+      "verified_on": "2027-01-01"
     },
     {
       "id": "garden-of-the-gods",
@@ -41,14 +41,14 @@
       "venue": "Garden of the Gods Visitor & Nature Center",
       "address": "1805 N 30th St, Colorado Springs, CO 80904",
       "dates": [
-        "2026-12-31",
         "2027-01-01",
         "2027-01-02",
         "2027-01-03",
         "2027-01-04",
         "2027-01-05",
         "2027-01-06",
-        "2027-01-07"
+        "2027-01-07",
+        "2027-01-08"
       ],
       "time": "Daylight recommended · check seasonal park hours",
       "price": "Free",
@@ -65,29 +65,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-31"
-    },
-    {
-      "id": "cos-63a16fded95869",
-      "title": "Cozy Coach and Holly Jolly Christmas Trolley Tours for Downtown Colorado Springs",
-      "address": "115 E. Platte Ave., Colorado Springs, CO 80903",
-      "venue": "115 E. Platte Ave.",
-      "dates": [
-        "2026-12-31"
-      ],
-      "time": "12:00 AM –11:55 PM",
-      "price": "Check listing for pricing",
-      "min_price": null,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/cozy-coach-and-holly-jolly-christmas-trolley-tours-for-downtown-colorado-springs/",
-      "photo_url": "https://www.visitcos.com/events/cozy-coach-and-holly-jolly-christmas-trolley-tours-for-downtown-colorado-springs/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-31"
+      "verified_on": "2027-01-01"
     },
     {
       "id": "cos-e79ff8a68594c1",
@@ -95,7 +73,7 @@
       "address": "30 West Dale Street, Colorado Springs, CO 80903",
       "venue": "30 West Dale Street",
       "dates": [
-        "2026-12-31"
+        "2027-01-01"
       ],
       "time": "10:00 AM –5:00 PM",
       "price": "Check listing for pricing",
@@ -109,7 +87,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-31"
+      "verified_on": "2027-01-01"
     },
     {
       "id": "cos-404eecc2eea715",
@@ -117,7 +95,7 @@
       "address": "200 S. Sierra Madre Street, Colorado Springs, CO 80903",
       "venue": "200 S. Sierra Madre Street",
       "dates": [
-        "2026-12-31"
+        "2027-01-01"
       ],
       "time": "10:00 AM –5:00 PM",
       "price": "Check listing for pricing",
@@ -131,7 +109,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-31"
+      "verified_on": "2027-01-01"
     },
     {
       "id": "cos-64b7aef0588b72",
@@ -139,7 +117,7 @@
       "address": "2752 W. Colorado Ave, Colorado Springs, CO 80904",
       "venue": "2752 W. Colorado Ave",
       "dates": [
-        "2026-12-31"
+        "2027-01-01"
       ],
       "time": "12:00 PM –5:00 PM",
       "price": "Free",
@@ -153,29 +131,7 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-31"
-    },
-    {
-      "id": "cos-90da7f0707eaa1",
-      "title": "Last Sunset of 2026 Hike",
-      "address": "410 JL Ranch Heights, Colorado Springs, CO 80926",
-      "venue": "410 JL Ranch Heights",
-      "dates": [
-        "2026-12-31"
-      ],
-      "time": "3:50 PM –4:30 PM",
-      "price": "Check listing for pricing",
-      "min_price": null,
-      "tags": [
-        "Family"
-      ],
-      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
-      "source_url": "https://www.visitcos.com/events/last-sunset-of-2026-hike/",
-      "photo_url": "https://www.visitcos.com/events/last-sunset-of-2026-hike/",
-      "latitude": null,
-      "longitude": null,
-      "image": null,
-      "verified_on": "2026-12-31"
+      "verified_on": "2027-01-01"
     },
     {
       "id": "cos-3358ea2827c9a9",
@@ -183,7 +139,7 @@
       "address": "4250 Cheyenne Mountain Zoo Rd, Colorado Springs, CO 80906",
       "venue": "4250 Cheyenne Mountain Zoo Rd",
       "dates": [
-        "2026-12-31"
+        "2027-01-01"
       ],
       "time": "5:00 PM –8:30 PM",
       "price": "Check listing for pricing",
@@ -197,7 +153,73 @@
       "latitude": null,
       "longitude": null,
       "image": null,
-      "verified_on": "2026-12-31"
+      "verified_on": "2027-01-01"
+    },
+    {
+      "id": "cos-c6b9a048ed5d81",
+      "title": "January First Friday at The Look Up Gallery!",
+      "address": "517 S. Cascade Avenue, Colorado Springs, CO 80903",
+      "venue": "517 S. Cascade Avenue",
+      "dates": [
+        "2027-01-01"
+      ],
+      "time": "5:00 PM –9:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/january-first-friday-at-the-look-up-gallery/",
+      "photo_url": "https://www.visitcos.com/events/january-first-friday-at-the-look-up-gallery/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2027-01-01"
+    },
+    {
+      "id": "cos-9bbfb6ef2e854e",
+      "title": "Pop-Up Art Show - Local Art, Insects and Nostalgia",
+      "address": "710 Rock Creek Canyon Rd, Colorado Springs, CO 80926",
+      "venue": "710 Rock Creek Canyon Rd",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "10:00 AM –2:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/pop-up-art-show-local-art-insects-and-nostalgia/",
+      "photo_url": "https://www.visitcos.com/events/pop-up-art-show-local-art-insects-and-nostalgia/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2027-01-01"
+    },
+    {
+      "id": "cos-fff3a8374ee79b",
+      "title": "Colorado College Men's Basketball vs. St. Thomas",
+      "address": "44 W Cache la Poudre St, Colorado Springs, CO 80903",
+      "venue": "44 W Cache la Poudre St",
+      "dates": [
+        "2027-01-02"
+      ],
+      "time": "1:00 PM –3:00 PM",
+      "price": "Check listing for pricing",
+      "min_price": null,
+      "tags": [
+        "Family"
+      ],
+      "description": "Visit Colorado Springs lists this event. Check age limits, availability and registration before visiting.",
+      "source_url": "https://www.visitcos.com/events/colorado-college-mens-basketball-vs-st-thomas/",
+      "photo_url": "https://www.visitcos.com/events/colorado-college-mens-basketball-vs-st-thomas/",
+      "latitude": null,
+      "longitude": null,
+      "image": null,
+      "verified_on": "2027-01-01"
     },
     {
       "id": "disney",
@@ -225,7 +247,7 @@
       "latitude": 38.788265077764,
       "longitude": -104.79424488954,
       "image": null,
-      "verified_on": "2026-12-31"
+      "verified_on": "2027-01-01"
     }
   ],
   "getaways": [
@@ -242,17 +264,17 @@
     }
   ],
   "weather": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "zip_code": "80923",
     "status": "available",
-    "summary": "Mostly Cloudy",
+    "summary": "Mostly Sunny",
     "high_f": 59,
     "low_f": 31,
-    "wind": "SW 5 mph",
+    "wind": "SE 5 mph",
     "precip_percent": 0,
     "issued_at": null,
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.926735&lon=-104.714341",
     "source_name": "National Weather Service (80923)",
-    "checked_at": "2026-12-31T14:47:14-07:00"
+    "checked_at": "2027-01-01T15:03:26-07:00"
   }
 }
